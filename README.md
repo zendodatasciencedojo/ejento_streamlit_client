@@ -201,16 +201,7 @@ This warning comes from the `streamlit-cookies-manager` library (v0.2.0) and is 
 3. **Add secrets** (see Step 3 above)
 4. **Deploy!**
 
-### Other Platforms
 
-The app can be deployed to any platform that supports Python and Streamlit:
-- Heroku
-- AWS
-- Google Cloud
-- Azure
-- Docker
-
-See [SETUP.md](SETUP.md) for platform-specific instructions.
 
 ---
 
@@ -224,30 +215,5 @@ See [SETUP.md](SETUP.md) for platform-specific instructions.
 
 ---
 
-## 🤝 Support
 
-**Need help?**
-1. Check [HOW_TO_GET_TOKEN.md](HOW_TO_GET_TOKEN.md) for authentication issues
-2. Check [SETUP.md](SETUP.md) for configuration issues
-3. Review troubleshooting section above
-4. Contact your Ejento administrator
-
----
-
-## 📝 License
-
-This project is provided as-is for use with the Ejento AI platform.
-
----
-
-## 🙏 Acknowledgments
-
-**Built with:**
-- [Streamlit](https://streamlit.io/) - Web framework
-- [Ejento AI](https://ejento.ai/) - AI platform
-- [Python Requests](https://requests.readthedocs.io/) - HTTP library
-
----
-
-**Built with Streamlit | Powered by Ejento AI**
 
